@@ -1,0 +1,22 @@
+[
+    {
+        "question": "The process by which plants make their food is called",
+        "options": [
+            "Respiration",
+            "Photosynthesis",
+            "Digestion",
+            "Transpiration"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "The hardest part of the human body is the",
+        "options": [
+            "Bone",
+            "Tooth",
+            "Nail",
+            "Skull"
+        ],
+        "answer": 1
+    }
+]
